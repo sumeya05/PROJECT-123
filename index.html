@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <h2>📋 Controls</h2>
+        <button onclick="addStudent()">➕ Add Student</button>
+        <button onclick="editStudent()">✏️ Edit Student</button>
+        <button onclick="deleteStudent()">🗑️ Delete Student</button>
+        <button onclick="sortStudents()">🔀 Sort Students</button>
+        <button onclick="exportData()">📁 Export Data</button>
+        <button onclick="filterStudents()">🔎 Filter Students</button>
+        <button onclick="refreshDashboard()">🔄 Refresh</button>
+        <button onclick="printDashboard()">🖨️ Print</button>
+        <button onclick="viewHelp()">❓ Help</button>
+        <button onclick="logout()">🚪 Logout</button>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <h1>🎓 Course Dashboard</h1>
+
+        <section id="student-info">
+          <h2>Student Information</h2>
+
+          <ul>
+            <li><strong>Name:</strong> John Doe</li>
+            <li><strong>Course:</strong> Introduction to Programming</li>
+            <li><strong>Enrollment Date:</strong> 2023-01-15</li>
+          </ul>
+
+          <ul>
+            <li><strong>Name:</strong> Jane Smith</li>
+            <li><strong>Course:</strong> Data Structures</li>
+            <li><strong>Enrollment Date:</strong> 2023-02-20</li>
+          </ul>
+
+          <ul>
+            <li><strong>Name:</strong> Emily Johnson</li>
+            <li><strong>Course:</strong> Web Development</li>
+            <li><strong>Enrollment Date:</strong> 2023-03-10</li>
+          </ul>
+
+          <ul>
+            <li><strong>Name:</strong> Michael Brown</li>
+            <li><strong>Course:</strong> Database Systems</li>
+            <li><strong>Enrollment Date:</strong> 2023-04-05</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

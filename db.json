@@ -1,0 +1,58 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "course": "Introduction to Programming",
+      "enrollmentDate": "2023-01-15"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "course": "Data Structures",
+      "enrollmentDate": "2023-02-20"
+    },
+    {
+      "id": 3,
+      "name": "Emily Johnson",
+      "course": "Web Development",
+      "enrollmentDate": "2023-03-10"
+    },
+    {
+      "id": 4,
+      "name": "Michael Brown",
+      "course": "Database Systems",
+      "enrollmentDate": "2023-04-05"
+    },
+    {
+      "id": 5,
+      "name": "Linda Davis",
+      "course": "Software Engineering",
+      "enrollmentDate": "2023-05-12"
+    },
+    {
+      "id": 6,
+      "name": "William Wilson",
+      "course": "Machine Learning",
+      "enrollmentDate": "2023-06-18"
+    },
+    {
+      "id": 7,
+      "name": "Elizabeth Garcia",
+      "course": "Cloud Computing",
+      "enrollmentDate": "2023-07-22"
+    },
+    {
+      "id": 8,
+      "name": "David Martinez",
+      "course": "Cybersecurity",
+      "enrollmentDate": "2023-08-30"
+    },
+    {
+      "id": 9,
+      "name": "Jennifer Rodriguez",
+      "course": "Mobile App Development",
+      "enrollmentDate": "2023-09-14"
+    }
+  ]
+}
